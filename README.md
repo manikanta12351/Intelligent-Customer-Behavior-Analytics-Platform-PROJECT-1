@@ -1,0 +1,2 @@
+# Intelligent-Customer-Behavior-Analytics-Platform-PROJECT-1
+An AI-powered customer analytics platform that analyzes customer behavior, purchasing patterns, and engagement data to identify valuable insights. It uses machine learning, data visualization, and predictive analytics to segment customers, forecast future behavior, and help businesses make data-driven marketing and customer retention decisions.
